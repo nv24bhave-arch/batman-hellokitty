@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Batman & HelloKitty 💖</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="loading-screen">
+    <h2>Loading our love story… 💕</h2>
+  </div>
+
+  <audio id="bg-music" src="https://cdn.pixabay.com/download/audio/2023/01/23/audio_7cba97c06a.mp3?filename=until-i-found-you-cover-133407.mp3" autoplay loop></audio>
+
+  <header>
+    <h1>🖤 Batman & HelloKitty 💖</h1>
+    <p id="days-counter"></p>
+  </header>
+
+  <main>
+    <section class="love-story">
+      <h2>Our Love Story</h2>
+      <p>Write about how you met, your first date, and your sweetest memories here 💞</p>
+    </section>
+
+    <section class="gallery">
+      <h2>Our Gallery 📸</h2>
+      <p>Add your favorite photos together!</p>
+      <div class="photo-grid"></div>
+    </section>
+
+    <section class="letters">
+      <h2>Love Letters 💌</h2>
+      <textarea placeholder="Write a love letter to each other here..."></textarea>
+    </section>
+
+    <section class="future-dreams">
+      <h2>Our Future Dreams 🌈</h2>
+      <p>Write down your dreams and plans together!</p>
+      <textarea placeholder="Add your shared dreams..."></textarea>
+    </section>
+  </main>
+
+  <div class="hearts"></div>
+  <script src="script.js"></script>
+</body>
+</html>
